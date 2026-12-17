@@ -16,6 +16,7 @@ matriz = []
 n = int(input("dime un numero:"))
 
 lista = crearPrimeraFila(n)
+matriz.append(lista)
 print (lista)
 
 crearTablas(lista, n, matriz)
